@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mission | CyberShield SME</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-shield">🛡</span>
+
+                <span class="logo-name">
+                    CYBERSHIELD
+                    <small>SME</small>
+                </span>
+            </a>
+
+            <nav class="navigation" id="navigation">
+
+                <a href="index.html">
+                    HOME
+                </a>
+
+                <a href="assessment.html" class="active">
+                    MISSION
+                </a>
+
+                <a href="results.html">
+                    RESULTS
+                </a>
+
+                <a href="case-studies.html">
+                    CASE STUDIES
+                </a>
+
+                <a href="about.html">
+                    ABOUT
+                </a>
+
+            </nav>
+
+            <a href="assessment.html" class="start-btn">
+                ⚡ START MISSION
+            </a>
+
+            <button class="menu-btn" id="menuBtn">
+                ☰
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <section class="assessment-page">
+
+            <!-- PAGE INTRO -->
+
+            <div class="assessment-intro">
+
+                <span class="mission-label">
+                    // MISSION 01
+                </span>
+
+                <h1>
+                    SME SECURITY
+                    <span>SCAN</span>
+                </h1>
+
+                <p>
+                    Evaluate your organization's cybersecurity
+                    posture by identifying common threats and
+                    security weaknesses.
+                </p>
+
+            </div>
+
+
+            <!-- PROGRESS -->
+
+            <div class="progress-container">
+
+                <div class="progress-info">
+
+                    <span>
+                        MISSION PROGRESS
+                    </span>
+
+                    <span id="progressText">
+                        0 / 5
+                    </span>
+
+                </div>
+
+                <div class="progress-bar">
+
+                    <div
+                        class="progress-fill"
+                        id="progressFill">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ASSESSMENT FORM -->
+
+            <form id="assessmentForm">
+
+
+                <!-- ================= BUSINESS INFO ================= -->
+
+                <section class="assessment-section">
+
+                    <div class="section-heading">
+
+                        <span>
+                            01
+                        </span>
+
+                        <div>
+
+                            <h2>
+                                BUSINESS PROFILE
+                            </h2>
+
+                            <p>
+                                Provide basic information about
+                                the organization being assessed.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+
+                            <label for="businessType">
+                                BUSINESS TYPE
+                            </label>
+
+                            <select
+                                id="businessType"
+                                required>
+
+                                <option value="">
+                                    Select business type
+                                </option>
+
+                                <option value="retail">
+                                    Retail
+                                </option>
+
+                                <option value="finance">
+                                    Finance
+                                </option>
+
+                                <option value="healthcare">
+                                    Healthcare
+                                </option>
+
+                                <option value="education">
+                                    Education
+                                </option>
+
+                                <option value="technology">
+                                    Technology
+                                </option>
+
+                                <option value="manufacturing">
+                                    Manufacturing
+                                </option>
+
+                                <option value="other">
+                                    Other
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="employees">
+                                NUMBER OF EMPLOYEES
+                            </label>
+
+                            <select
+                                id="employees"
+                                required>
+
+                                <option value="">
+                                    Select range
+                                </option>
+
+                                <option value="1-10">
+                                    1 - 10
+                                </option>
+
+                                <option value="11-50">
+                                    11 - 50
+                                </option>
+
+                                <option value="51-100">
+                                    51 - 100
+                                </option>
+
+                                <option value="101-250">
+                                    101 - 250
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ================= THREATS ================= -->
+
+                <section class="assessment-section">
+
+                    <div class="section-heading">
+
+                        <span>
+                            02
+                        </span>
+
+                        <div>
+
+                            <h2>
+                                THREAT ASSESSMENT
+                            </h2>
+
+                            <p>
+                                Rate each threat according to
+                                its likelihood and potential impact.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHISHING -->
+
+                    <div class="threat-card">
+
+                        <div class="threat-header">
+
+                            <div>
+
+                                <span class="threat-number">
+                                    THREAT 01
+                                </span>
+
+                                <h3>
+                                    PHISHING
+                                </h3>
+
+                            </div>
+
+                            <span class="threat-code">
+                                THR-001
+                            </span>
+
+                        </div>
+
+                        <p>
+                            How likely is your organization to
+                            experience phishing attacks?
+                        </p>
+
+
+                        <div class="rating-grid">
+
+                            <div class="form-group">
+
+                                <label>
+                                    LIKELIHOOD
+                                </label>
+
+                                <select
+                                    name="phishingLikelihood"
+                                    class="risk-input"
+                                    required>
+
+                                    <option value="">
+                                        Select
+                                    </option>
+
+                                    <option value="1">
+                                        1 — Very Low
+                                    </option>
+
+                                    <option value="2">
+                                        2 — Low
+                                    </option>
+
+                                    <option value="3">
+                                        3 — Moderate
+                                    </option>
+
+                                    <option value="4">
+                                        4 — High
+                                    </option>
+
+                                    <option value="5">
+                                        5 — Very High
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    IMPACT
+                                </label>
+
+                                <select
+                                    name="phishingImpact"
+                                    class="risk-input"
+                                    required>
+
+                                    <option value="">
+                                        Select
+                                    </option>
+
+                                    <option value="1">
+                                        1 — Minimal
+                                    </option>
+
+                                    <option value="2">
+                                        2 — Low
+                                    </option>
+
+                                    <option value="3">
+                                        3 — Moderate
+                                    </option>
+
+                                    <option value="4">
+                                        4 — High
+                                    </option>
+
+                                    <option value="5">
+                                        5 — Severe
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- RANSOMWARE -->
+
+                    <div class="threat-card">
+
+                        <div class="threat-header">
+
+                            <div>
+
+                                <span class="threat-number">
+                                    THREAT 02
+                                </span>
+
+                                <h3>
+                                    RANSOMWARE
+                                </h3>
+
+                            </div>
+
+                            <span class="threat-code">
+                                THR-002
+                            </span>
+
+                        </div>
+
+                        <p>
+                            How vulnerable is the organization
+                            to ransomware attacks?
+                        </p>
+
+
+                        <div class="rating-grid">
+
+                            <div class="form-group">
+
+                                <label>
+                                    LIKELIHOOD
+                                </label>
+
+                                <select
+                                    name="ransomwareLikelihood"
+                                    class="risk-input"
+                                    required>
+
+                                    <option value="">
+                                        Select
+                                    </option>
+
+                                    <option value="1">
+                                        1 — Very Low
+                                    </option>
+
+                                    <option value="2">
+                                        2 — Low
+                                    </option>
+
+                                    <option value="3">
+                                        3 — Moderate
+                                    </option>
+
+                                    <option value="4">
+                                        4 — High
+                                    </option>
+
+                                    <option value="5">
+                                        5 — Very High
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    IMPACT
+                                </label>
+
+                                <select
+                                    name="ransomwareImpact"
+                                    class="risk-input"
+                                    required>
+
+                                    <option value="">
+                                        Select
+                                    </option>
+
+                                    <option value="1">
+                                        1 — Minimal
+                                    </option>
+
+                                    <option value="2">
+                                        2 — Low
+                                    </option>
+
+                                    <option value="3">
+                                        3 — Moderate
+                                    </option>
+
+                                    <option value="4">
+                                        4 — High
+                                    </option>
+
+                                    <option value="5">
+                                        5 — Severe
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- INSIDER THREAT -->
+
+                    <div class="threat-card">
+
+                        <div class="threat-header">
+
+                            <div>
+
+                                <span class="threat-number">
+                                    THREAT 03
+                                </span>
+
+                                <h3>
+                                    INSIDER THREAT
+                                </h3>
+
+                            </div>
+
+                            <span class="threat-code">
+                                THR-003
+                            </span>
+
+                        </div>
+
+                        <p>
+                            How likely is accidental or malicious
+                            activity by employees?
+                        </p>
+
+
+                        <div class="rating-grid">
+
+                            <div class="form-group">
+
+                                <label>
+                                    LIKELIHOOD
+                                </label>
+
+                                <select
+                                    name="insiderLikelihood"
+                                    class="risk-input"
+                                    required>
+
+                                    <option value="">
+                                        Select
+                                    </option>
+
+                                    <option value="1">
+                                        1 — Very Low
+                                    </option>
+
+                                    <option value="2">
+                                        2 — Low
+                                    </option>
+
+                                    <option value="3">
+                                        3 — Moderate
+                                    </option>
+
+                                    <option value="4">
+                                        4 — High
+                                    </option>
+
+                                    <option value="5">
+                                        5 — Very High
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    IMPACT
+                                </label>
+
+                                <select
+                                    name="insiderImpact"
+                                    class="risk-input"
+                                    required>
+
+                                    <option value="">
+                                        Select
+                                    </option>
+
+                                    <option value="1">
+                                        1 — Minimal
+                                    </option>
+
+                                    <option value="2">
+                                        2 — Low
+                                    </option>
+
+                                    <option value="3">
+                                        3 — Moderate
+                                    </option>
+
+                                    <option value="4">
+                                        4 — High
+                                    </option>
+
+                                    <option value="5">
+                                        5 — Severe
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- WEAK PASSWORDS -->
+
+                    <div class="threat-card">
+
+                        <div class="threat-header">
+
+                            <div>
+
+                                <span class="threat-number">
+                                    THREAT 04
+                                </span>
+
+                                <h3>
+                                    WEAK PASSWORDS
+                                </h3>
+
+                            </div>
+
+                            <span class="threat-code">
+                                THR-004
+                            </span>
+
+                        </div>
+
+                        <p>
+                            How common are weak, reused or
+                            shared passwords?
+                        </p>
+
+
+                        <div class="rating-grid">
+
+                            <div class="form-group">
+
+                                <label>
+                                    LIKELIHOOD
+                                </label>
+
+                                <select
+                                    name="passwordLikelihood"
+                                    class="risk-input"
+                                    required>
+
+                                    <option value="">
+                                        Select
+                                    </option>
+
+                                    <option value="1">
+                                        1 — Very Low
+                                    </option>
+
+                                    <option value="2">
+                                        2 — Low
+                                    </option>
+
+                                    <option value="3">
+                                        3 — Moderate
+                                    </option>
+
+                                    <option value="4">
+                                        4 — High
+                                    </option>
+
+                                    <option value="5">
+                                        5 — Very High
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    IMPACT
+                                </label>
+
+                                <select
+                                    name="passwordImpact"
+                                    class="risk-input"
+                                    required>
+
+                                    <option value="">
+                                        Select
+                                    </option>
+
+                                    <option value="1">
+                                        1 — Minimal
+                                    </option>
+
+                                    <option value="2">
+                                        2 — Low
+                                    </option>
+
+                                    <option value="3">
+                                        3 — Moderate
+                                    </option>
+
+                                    <option value="4">
+                                        4 — High
+                                    </option>
+
+                                    <option value="5">
+                                        5 — Severe
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DATA BREACH -->
+
+                    <div class="threat-card">
+
+                        <div class="threat-header">
+
+                            <div>
+
+                                <span class="threat-number">
+                                    THREAT 05
+                                </span>
+
+                                <h3>
+                                    DATA BREACH
+                                </h3>
+
+                            </div>
+
+                            <span class="threat-code">
+                                THR-005
+                            </span>
+
+                        </div>
+
+                        <p>
+                            How exposed is the organization
+                            to unauthorized data access?
+                        </p>
+
+
+                        <div class="rating-grid">
+
+                            <div class="form-group">
+
+                                <label>
+                                    LIKELIHOOD
+                                </label>
+
+                                <select
+                                    name="breachLikelihood"
+                                    class="risk-input"
+                                    required>
+
+                                    <option value="">
+                                        Select
+                                    </option>
+
+                                    <option value="1">
+                                        1 — Very Low
+                                    </option>
+
+                                    <option value="2">
+                                        2 — Low
+                                    </option>
+
+                                    <option value="3">
+                                        3 — Moderate
+                                    </option>
+
+                                    <option value="4">
+                                        4 — High
+                                    </option>
+
+                                    <option value="5">
+                                        5 — Very High
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label>
+                                    IMPACT
+                                </label>
+
+                                <select
+                                    name="breachImpact"
+                                    class="risk-input"
+                                    required>
+
+                                    <option value="">
+                                        Select
+                                    </option>
+
+                                    <option value="1">
+                                        1 — Minimal
+                                    </option>
+
+                                    <option value="2">
+                                        2 — Low
+                                    </option>
+
+                                    <option value="3">
+                                        3 — Moderate
+                                    </option>
+
+                                    <option value="4">
+                                        4 — High
+                                    </option>
+
+                                    <option value="5">
+                                        5 — Severe
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ================= SECURITY CONTROLS ================= -->
+
+                <section class="assessment-section">
+
+                    <div class="section-heading">
+
+                        <span>
+                            03
+                        </span>
+
+                        <div>
+
+                            <h2>
+                                SECURITY CONTROLS
+                            </h2>
+
+                            <p>
+                                Select the security measures
+                                currently implemented.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="controls-grid">
+
+                        <label class="control-option">
+
+                            <input
+                                type="checkbox"
+                                name="controls"
+                                value="firewall">
+
+                            <span>
+                                FIREWALL
+                            </span>
+
+                        </label>
+
+
+                        <label class="control-option">
+
+                            <input
+                                type="checkbox"
+                                name="controls"
+                                value="mfa">
+
+                            <span>
+                                MULTI-FACTOR AUTHENTICATION
+                            </span>
+
+                        </label>
+
+
+                        <label class="control-option">
+
+                            <input
+                                type="checkbox"
+                                name="controls"
+                                value="backup">
+
+                            <span>
+                                DATA BACKUPS
+                            </span>
+
+                        </label>
+
+
+                        <label class="control-option">
+
+                            <input
+                                type="checkbox"
+                                name="controls"
+                                value="training">
+
+                            <span>
+                                EMPLOYEE TRAINING
+                            </span>
+
+                        </label>
+
+
+                        <label class="control-option">
+
+                            <input
+                                type="checkbox"
+                                name="controls"
+                                value="antivirus">
+
+                            <span>
+                                ANTIVIRUS / EDR
+                            </span>
+
+                        </label>
+
+
+                        <label class="control-option">
+
+                            <input
+                                type="checkbox"
+                                name="controls"
+                                value="updates">
+
+                            <span>
+                                REGULAR UPDATES
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                </section>
+
+
+                <!-- ================= SUBMIT ================= -->
+
+                <div class="submit-section">
+
+                    <p>
+                        Review your answers before launching
+                        the security scan.
+                    </p>
+
+                    <button
+                        type="submit"
+                        class="primary-btn submit-btn">
+
+                        ⚡ RUN SECURITY SCAN
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+
+                    <span class="logo-shield">
+                        🛡
+                    </span>
+
+                    <span class="logo-name">
+                        CYBERSHIELD
+                        <small>SME</small>
+                    </span>
+
+                </a>
+
+                <p>
+                    Cybersecurity Risk Assessment Framework
+                    for Small and Medium Businesses.
+                </p>
+
+            </div>
+
+
+            <div class="footer-developer">
+
+                <h3>
+                    DEVELOPED BY
+                </h3>
+
+                <h4>
+                    Priti Shete
+                </h4>
+
+                <p>
+                    AI & Data Science | Cybersecurity
+                </p>
+
+                <div class="social-links">
+
+                    <a
+                        href="https://www.linkedin.com/in/shetepriti80"
+                        target="_blank">
+                        LinkedIn
+                    </a>
+
+                    <a
+                        href="https://www.instagram.com/pri.tishete"
+                        target="_blank">
+                        Instagram
+                    </a>
+
+                    <a
+                        href="https://x.com/ShetePriti80"
+                        target="_blank">
+                        X
+                    </a>
+
+                    <a
+                        href="mailto:shetepriti80@gmail.com">
+                        Email
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © 2026 CyberShield SME
+            </span>
+
+            <span>
+                SECURE • ANALYZE • DEFEND
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= MOBILE MENU ================= -->
+
+    <script>
+
+        const menuBtn =
+            document.getElementById("menuBtn");
+
+        const navigation =
+            document.getElementById("navigation");
+
+        menuBtn.addEventListener("click", () => {
+
+            navigation.classList.toggle("show");
+
+        });
+
+    </script>
+
+
+    <!-- ASSESSMENT JAVASCRIPT -->
+
+    <script src="js/assessment.js"></script>
+
+</body>
+
+</html>
