@@ -2871,3 +2871,486 @@ main {
     }
 
 }
+/* =========================================================
+   CYBERSHIELD SME — MISSION / ASSESSMENT PAGE
+   Blood Red • Dark • CTF Style
+========================================================= */
+
+/* ---------- Assessment Container ---------- */
+
+.assessment-page {
+    width: min(1150px, 92%);
+    margin: 0 auto;
+    padding: 70px 0 100px;
+}
+
+/* ---------- Intro ---------- */
+
+.assessment-intro {
+    margin-bottom: 45px;
+}
+
+.mission-label {
+    display: block;
+    color: #e00020;
+    font-family: "Orbitron", monospace;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 14px;
+}
+
+.assessment-intro h1 {
+    font-family: "Orbitron", sans-serif;
+    font-size: clamp(34px, 5vw, 58px);
+    line-height: 1.1;
+    margin: 0 0 18px;
+    letter-spacing: 1px;
+}
+
+.assessment-intro h1 span {
+    color: #e00020;
+}
+
+.assessment-intro p {
+    max-width: 750px;
+    color: #888;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   PROGRESS
+========================================================= */
+
+.progress-container {
+    margin-bottom: 45px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+
+    color: #777;
+    font-family: "Orbitron", monospace;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.progress-info span:last-child {
+    color: #e00020;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 5px;
+    background: #181818;
+    border: 1px solid #252525;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #e00020;
+    transition: width 0.3s ease;
+}
+
+
+/* =========================================================
+   MAIN SECTIONS
+========================================================= */
+
+.assessment-section {
+    position: relative;
+    background: #080808;
+    border: 1px solid #222;
+    padding: 32px;
+    margin-bottom: 30px;
+}
+
+.assessment-section::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background: #e00020;
+}
+
+
+/* ---------- Section Heading ---------- */
+
+.section-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.section-heading > span {
+    color: #e00020;
+    font-family: "Orbitron", monospace;
+    font-size: 12px;
+    font-weight: 700;
+    padding-top: 4px;
+}
+
+.section-heading h2 {
+    margin: 0 0 8px;
+
+    font-family: "Orbitron", sans-serif;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.section-heading p {
+    margin: 0;
+    color: #777;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   BUSINESS PROFILE
+========================================================= */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+
+    color: #888;
+    font-family: "Orbitron", monospace;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.form-group select {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 14px 15px;
+
+    background: #101010;
+    color: #eee;
+
+    border: 1px solid #2a2a2a;
+    border-radius: 0;
+
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+
+    outline: none;
+    cursor: pointer;
+
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.form-group select:hover {
+    border-color: #444;
+}
+
+.form-group select:focus {
+    border-color: #e00020;
+    box-shadow: 0 0 0 1px #e00020;
+}
+
+
+/* =========================================================
+   THREAT CARDS
+========================================================= */
+
+.threat-card {
+    position: relative;
+
+    background: #0b0b0b;
+    border: 1px solid #242424;
+
+    padding: 25px;
+    margin-bottom: 16px;
+
+    transition:
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.threat-card:hover {
+    border-color: #444;
+    transform: translateY(-2px);
+}
+
+
+/* ---------- Threat Header ---------- */
+
+.threat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    margin-bottom: 15px;
+}
+
+.threat-number {
+    display: block;
+
+    color: #666;
+    font-family: "Orbitron", monospace;
+    font-size: 9px;
+    letter-spacing: 2px;
+
+    margin-bottom: 7px;
+}
+
+.threat-card h3 {
+    margin: 0;
+
+    font-family: "Orbitron", sans-serif;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.threat-code {
+    color: #e00020;
+
+    font-family: monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+
+    border: 1px solid #3a1118;
+    padding: 6px 9px;
+}
+
+.threat-card > p {
+    color: #777;
+    font-size: 12px;
+    line-height: 1.6;
+
+    margin-bottom: 22px;
+}
+
+
+/* =========================================================
+   LIKELIHOOD / IMPACT
+========================================================= */
+
+.rating-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.rating-grid .form-group {
+    background: #0f0f0f;
+    border: 1px solid #202020;
+    padding: 15px;
+}
+
+.rating-grid select {
+    background: #080808;
+}
+
+
+/* =========================================================
+   SECURITY CONTROLS
+========================================================= */
+
+.controls-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.control-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 17px;
+
+    background: #0c0c0c;
+    border: 1px solid #222;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease;
+}
+
+.control-option:hover {
+    border-color: #e00020;
+    background: #101010;
+}
+
+.control-option input {
+    width: 16px;
+    height: 16px;
+
+    accent-color: #e00020;
+
+    cursor: pointer;
+}
+
+.control-option span {
+    color: #aaa;
+
+    font-family: "Orbitron", sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================================================
+   SUBMIT / SECURITY SCAN
+========================================================= */
+
+.submit-section {
+    text-align: center;
+
+    padding: 45px 25px;
+
+    background: #080808;
+    border: 1px solid #242424;
+
+    margin-top: 10px;
+}
+
+.submit-section p {
+    color: #666;
+
+    font-family: monospace;
+    font-size: 11px;
+
+    margin-bottom: 20px;
+}
+
+.submit-btn {
+    min-width: 230px;
+
+    padding: 15px 25px;
+
+    background: #a80018;
+    color: #fff;
+
+    border: 1px solid #e00020;
+
+    font-family: "Orbitron", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+.submit-btn:hover {
+    background: #e00020;
+
+    box-shadow:
+        0 0 20px rgba(224, 0, 32, 0.25);
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .assessment-page {
+        width: 90%;
+        padding: 45px 0 70px;
+    }
+
+    .assessment-intro h1 {
+        font-size: 32px;
+    }
+
+    .assessment-section {
+        padding: 22px;
+    }
+
+    .form-grid,
+    .rating-grid,
+    .controls-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        gap: 12px;
+    }
+
+    .section-heading h2 {
+        font-size: 17px;
+    }
+
+    .threat-card {
+        padding: 20px;
+    }
+
+    .threat-header {
+        gap: 15px;
+    }
+
+    .threat-code {
+        font-size: 8px;
+    }
+
+    .submit-btn {
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 450px) {
+
+    .assessment-page {
+        width: 92%;
+    }
+
+    .assessment-intro h1 {
+        font-size: 27px;
+    }
+
+    .assessment-section {
+        padding: 18px;
+    }
+
+    .threat-card {
+        padding: 17px;
+    }
+
+    .threat-header {
+        flex-direction: column;
+    }
+
+    .threat-code {
+        align-self: flex-start;
+    }
+
+    .progress-info {
+        font-size: 8px;
+    }
+}
