@@ -8,6 +8,16 @@ The application provides a simple risk assessment process based on **Likelihood 
 
 ---
 
+## 🚀 Live Demo
+
+🌐 **[Visit CyberShield-SME](https://shetepriti80.github.io/CyberShield-SME/)**
+
+---
+
+## 📌 About the Project
+
+CyberShield-SME is a web-based cybersecurity risk assessment tool...
+
 ## 🚀 Project Overview
 
 Small and Medium Enterprises are increasingly exposed to cybersecurity threats such as phishing, ransomware, insider threats, weak passwords, and data breaches.
